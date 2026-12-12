@@ -42,7 +42,7 @@ Para comprar un ítem con `comprarItem`, primero el jugador debe autorizar el ga
 Igual que en la whitelist, los `mapping` de `jugadores` e `inventarios` son `private` y se consultan desde fuera con `obtenerPerfil` y `obtenerInventario`. Todas las validaciones usan errores personalizados y cada cambio emite su evento correspondiente.
 
 ## 4. Retirada automática de ETH
-Todas las pruenas ent testnet se ha usado un umbral pequeño(0.002 ETH), en produccion debera ser 10 ETH. 
+Todas las pruebas en testnet se ha usado un umbral pequeño(0.002 ETH), en producción debería ser 10 ETH. 
 Como un smart contract no tiene temporizadores ni tareas programadas, la comprobación del saldo se dispara cada vez que `JoyfeGame` recibe ETH, tanto en `swapEthPorJoy` como en la función `receive`.
 
 Ambas llaman a la función interna `_verificarYRetirarEth`, que comprueba si el balance del contrato (`address(this).balance`) ha llegado o superado `umbralRetirada`. Si se cumple, se transfiere todo el ETH acumulado al `owner` usando `.call{value: saldo}("")`, revierte con `ErrorEnvioEth` si falla el envío y emite el evento `FondosRetirados`.
