@@ -16,7 +16,7 @@
 | Requisito | Prueba realizada | TX hash |
 | :--- | :--- | :--- |
 | **F-1** | Intento de `mint` en `JoyfeToken` desde una cuenta no autorizada (revertido) | `0x58188df024618bddffe41d8a3c02b1cc260f792fc3a902f8d6158b1d990ee58f` |
-| **F-2** | Permitir y banear una dirección en `JoyfeWhitelist` + consulta de estado | Allow: `0x58f892873f44a27637afbf7d011795f70cbe72a39fda9a74c18e78e4a47109b0`,  Ban: `0x2ba2ea44f67cd2e16a4f41b7623760ea42467d30bbf078c0be754236589382d5`|
+| **F-2** | Permitir y banear una dirección en `JoyfeWhitelist` + consulta de estado | Allow: `0xed12f8a884293be53410771e72eefe263e8a42f71bc21c771029647f4989ba63`,  Ban: `0x6475caf46e849f8069b99a8dc3962c318f4879185233a9801fa8a43aab78dbe5`|
 | **F-3** | Dar de alta (`permitirJugador`) y banear (`banearJugador`) desde `JoyfeGame` | Permitir: `0xffafc8650e0d1f65b171e34d79e6ab016b02bf59f58263a32dc269d8e2c9e5bb`, Banear: `0x0694ab8faabe6bf7213b3b71836260740bf32c6fdaacb07c8889c19a24a7303f` |
 | **F-4** | Registro de jugador con alias (`registrarJugador`) y rechazo de cuenta no permitida/baneada | Registro aprovado: `0x1210eac7e8d2f2eb3c266ce7a6951be685cfe130b83945c6ca5b9840efcbcb23`, Resgistro rechazado: `0xcbc912a3137edb6bffde812730b53d258b43718ee01ccc71a13c09432135a18a` |
 | **F-5** | Swap de ETH a JOY (`swapEthPorJoy`) aplicando el tipo de cambio fijo (1 ETH = 1.000 JOY) | `0xfbdf50439d7fb43f3ee95c590e547b4c1f98dd38cf12db028ac3ba8680554cb8` |
